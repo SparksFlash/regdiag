@@ -21,7 +21,7 @@ model = LinearRegression().fit(X, y)
 regdiag.diagnose(model, X, y)
 ```
 
-![Regression diagnostics example](assets/diagnostics_demo.png)
+![Regression diagnostics example](https://raw.githubusercontent.com/SparksFlash/regdiag/main/assets/diagnostics_demo.png)
 
 ## Why regdiag
 

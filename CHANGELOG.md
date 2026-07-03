@@ -1,6 +1,11 @@
 # Changelog
 
-## [0.1.0] - Unreleased
+## [0.1.1]
+
+- Fix README hero image not rendering on PyPI (relative path doesn't resolve
+  there; switched to an absolute GitHub raw URL).
+
+## [0.1.0]
 
 Initial release.
 
