@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2]
+
+- Fix author email in package metadata.
+
 ## [0.1.1]
 
 - Fix README hero image not rendering on PyPI (relative path doesn't resolve
