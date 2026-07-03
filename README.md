@@ -3,7 +3,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/regdiag.svg)](https://pypi.org/project/regdiag/)
 [![Python versions](https://img.shields.io/pypi/pyversions/regdiag.svg)](https://pypi.org/project/regdiag/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/regdiag/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/regdiag/actions/workflows/ci.yml)
+[![CI](https://github.com/SparksFlash/regdiag/actions/workflows/ci.yml/badge.svg)](https://github.com/SparksFlash/regdiag/actions/workflows/ci.yml)
 
 **R's `plot(lm_model)` for Python — one line, works with both `statsmodels` and `scikit-learn`.**
 

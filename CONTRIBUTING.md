@@ -5,7 +5,7 @@ Thanks for considering a contribution!
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/regdiag.git
+git clone https://github.com/SparksFlash/regdiag.git
 cd regdiag
 pip install -e ".[dev]"
 ```

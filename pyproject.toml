@@ -54,9 +54,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_GITHUB_USERNAME/regdiag"
-Repository = "https://github.com/YOUR_GITHUB_USERNAME/regdiag"
-"Bug Tracker" = "https://github.com/YOUR_GITHUB_USERNAME/regdiag/issues"
+Homepage = "https://github.com/SparksFlash/regdiag"
+Repository = "https://github.com/SparksFlash/regdiag"
+"Bug Tracker" = "https://github.com/SparksFlash/regdiag/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/regdiag"]
