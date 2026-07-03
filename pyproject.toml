@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "regdiag"
+version = "0.1.0"
+description = "R-style regression diagnostic plots (plot(lm)) for statsmodels and scikit-learn"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Sourav", email = "ug2102027@cse.pstu.ac.bd" }]
+keywords = [
+    "regression",
+    "diagnostics",
+    "statsmodels",
+    "scikit-learn",
+    "linear-regression",
+    "cooks-distance",
+    "leverage",
+    "qq-plot",
+    "residuals",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+    "scikit-learn>=1.1",
+]
+
+[project.optional-dependencies]
+statsmodels = ["statsmodels>=0.14"]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "ruff",
+    "build",
+    "twine",
+    "statsmodels>=0.14",
+    "pandas",
+]
+
+[project.urls]
+Homepage = "https://github.com/YOUR_GITHUB_USERNAME/regdiag"
+Repository = "https://github.com/YOUR_GITHUB_USERNAME/regdiag"
+"Bug Tracker" = "https://github.com/YOUR_GITHUB_USERNAME/regdiag/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/regdiag"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=regdiag --cov-report=term-missing"
+testpaths = ["tests"]
